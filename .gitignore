@@ -1,0 +1,8 @@
+﻿# Vosk speech model (2.7 GB) - download vosk-model-en-us-0.22 from https://alphacephei.com/vosk/models and unzip here
+vosk-model-*/
+__pycache__/
+*.pyc
+build/
+dist/
+# runtime transcripts may contain private meeting content
+translation_log.txt
